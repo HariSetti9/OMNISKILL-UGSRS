@@ -1,0 +1,41 @@
+OMNISKILL | Windows setup and live demonstration
+https://github.com/HariSetti9/OMNISKILL-UGSRS
+
+Use Windows Command Prompt (CMD). Copy only the commands in each section.
+First setup needs internet access. Use 64-bit Python 3.12.
+
+1. Install Git and Python if missing. Skip if both are installed.
+
+winget install --id Git.Git -e --accept-package-agreements --accept-source-agreements
+winget install --id Python.Python.3.12 -e --scope user --accept-package-agreements --accept-source-agreements
+
+Close CMD and open it again. Check both versions.
+
+git --version
+py -3.12 --version
+
+2. Clone once and run. If you already cloned the project, use section 4.
+
+cd /d "%USERPROFILE%" && git clone --single-branch --branch main https://github.com/HariSetti9/OMNISKILL-UGSRS.git
+cd /d "%USERPROFILE%\OMNISKILL-UGSRS" && RUN.cmd
+
+Wait for dependencies and robot models to download. Two desktop windows
+should open. Click "Watch H1 walk" in Controls and follow the numbered steps.
+Close both windows before entering the next command.
+
+3. Check the saved results. This does not repeat training.
+
+cd /d "%USERPROFILE%\OMNISKILL-UGSRS" && .venv\Scripts\python.exe verify.py
+
+Expected results
+Independent practice passed 2 of 3 runs. H1 reuse passed 3 of 3.
+Push test counts are 24, 32 and 33 out of 48.
+The earlier 100-case comparison is checked separately.
+
+4. Update and run again with internet access.
+
+cd /d "%USERPROFILE%\OMNISKILL-UGSRS" && git pull --ff-only origin main && RUN.cmd
+
+5. Run the installed version without checking for updates.
+
+cd /d "%USERPROFILE%\OMNISKILL-UGSRS" && RUN.cmd
