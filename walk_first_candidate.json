@@ -1,0 +1,1715 @@
+{
+ "settings": [
+  0.6275026018613385,
+  1.302302184319885,
+  1.0355238777313038,
+  73.12968390037229,
+  -0.03826608076702427,
+  -0.610239560705693,
+  3.32191309128473,
+  -3.3928134365171463,
+  6.898853752986778
+ ],
+ "rows": [
+  {
+   "applied": true,
+   "before_m": 1.266,
+   "feet_before_m": [
+    1.237,
+    1.313
+   ],
+   "angle_deg": 0,
+   "side_m": 0.009,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2276,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.145,
+   "last_m": 0.319
+  },
+  {
+   "applied": true,
+   "before_m": 1.143,
+   "feet_before_m": [
+    1.107,
+    1.166
+   ],
+   "angle_deg": 0,
+   "side_m": 0.326,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2101,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.185,
+   "last_m": 0.317
+  },
+  {
+   "applied": true,
+   "before_m": 1.054,
+   "feet_before_m": [
+    1.017,
+    1.114
+   ],
+   "angle_deg": 0,
+   "side_m": -0.056,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 1983,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.137,
+   "last_m": 0.321
+  },
+  {
+   "applied": true,
+   "before_m": 1.471,
+   "feet_before_m": [
+    1.449,
+    1.502
+   ],
+   "angle_deg": 0,
+   "side_m": 0.127,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2582,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.211,
+   "last_m": 0.34
+  },
+  {
+   "applied": true,
+   "before_m": 1.001,
+   "feet_before_m": [
+    1.017,
+    0.946
+   ],
+   "angle_deg": 0,
+   "side_m": -0.08,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 1908,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.059,
+   "last_m": 0.315
+  },
+  {
+   "applied": true,
+   "before_m": 0.777,
+   "feet_before_m": [
+    0.81,
+    0.744
+   ],
+   "angle_deg": 90,
+   "side_m": 0.301,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 1575,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.144,
+   "last_m": 0.332
+  },
+  {
+   "applied": true,
+   "before_m": 1.361,
+   "feet_before_m": [
+    1.326,
+    1.377
+   ],
+   "angle_deg": 90,
+   "side_m": 0.282,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2403,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.105,
+   "last_m": 0.323
+  },
+  {
+   "applied": true,
+   "before_m": 1.61,
+   "feet_before_m": [
+    1.661,
+    1.588
+   ],
+   "angle_deg": 90,
+   "side_m": 0.907,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2784,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.216,
+   "last_m": 0.32
+  },
+  {
+   "applied": true,
+   "before_m": 1.225,
+   "feet_before_m": [
+    1.237,
+    1.172
+   ],
+   "angle_deg": 90,
+   "side_m": 0.325,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2220,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.992,
+   "last_m": 0.342
+  },
+  {
+   "applied": true,
+   "before_m": 0.958,
+   "feet_before_m": [
+    1.013,
+    0.949
+   ],
+   "angle_deg": 90,
+   "side_m": 1.303,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 1850,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.984,
+   "last_m": 0.268
+  },
+  {
+   "applied": true,
+   "before_m": 0.817,
+   "feet_before_m": [
+    0.81,
+    0.824
+   ],
+   "angle_deg": 180,
+   "side_m": 0.472,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 1639,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.044,
+   "last_m": 0.306
+  },
+  {
+   "applied": true,
+   "before_m": 1.35,
+   "feet_before_m": [
+    1.28,
+    1.377
+   ],
+   "angle_deg": 180,
+   "side_m": 0.224,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2382,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.101,
+   "last_m": 0.334
+  },
+  {
+   "applied": true,
+   "before_m": 1.091,
+   "feet_before_m": [
+    1.017,
+    1.166
+   ],
+   "angle_deg": 180,
+   "side_m": 0.022,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2024,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.174,
+   "last_m": 0.325
+  },
+  {
+   "applied": true,
+   "before_m": 1.802,
+   "feet_before_m": [
+    1.828,
+    1.808
+   ],
+   "angle_deg": 180,
+   "side_m": 0.085,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 3055,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.186,
+   "last_m": 0.333
+  },
+  {
+   "applied": true,
+   "before_m": 0.784,
+   "feet_before_m": [
+    0.81,
+    0.743
+   ],
+   "angle_deg": 180,
+   "side_m": 0.062,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 1587,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.203,
+   "last_m": 0.327
+  },
+  {
+   "applied": true,
+   "before_m": 1.401,
+   "feet_before_m": [
+    1.451,
+    1.377
+   ],
+   "angle_deg": 270,
+   "side_m": 0.032,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2474,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.11,
+   "last_m": 0.33
+  },
+  {
+   "applied": true,
+   "before_m": 1.799,
+   "feet_before_m": [
+    1.818,
+    1.808
+   ],
+   "angle_deg": 270,
+   "side_m": -0.015,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 3051,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.195,
+   "last_m": 0.329
+  },
+  {
+   "applied": true,
+   "before_m": 1.701,
+   "feet_before_m": [
+    1.66,
+    1.762
+   ],
+   "angle_deg": 270,
+   "side_m": 0.079,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 2909,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.236,
+   "last_m": 0.322
+  },
+  {
+   "applied": true,
+   "before_m": 1.795,
+   "feet_before_m": [
+    1.799,
+    1.808
+   ],
+   "angle_deg": 270,
+   "side_m": -0.055,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 3043,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.212,
+   "last_m": 0.325
+  },
+  {
+   "applied": true,
+   "before_m": 0.859,
+   "feet_before_m": [
+    0.81,
+    0.94
+   ],
+   "angle_deg": 270,
+   "side_m": 0.134,
+   "role": "Adjusted",
+   "force": 1,
+   "tick": 1696,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.088,
+   "last_m": 0.337
+  },
+  {
+   "applied": true,
+   "before_m": 0.762,
+   "feet_before_m": [
+    0.81,
+    0.744
+   ],
+   "angle_deg": 0,
+   "side_m": 0.121,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1554,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.226,
+   "last_m": 0.332
+  },
+  {
+   "applied": true,
+   "before_m": 0.954,
+   "feet_before_m": [
+    1.006,
+    0.948
+   ],
+   "angle_deg": 0,
+   "side_m": 0.484,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1845,
+   "status": "Fell",
+   "seconds": 5.564,
+   "position": 2.226,
+   "last_m": 0.803
+  },
+  {
+   "applied": true,
+   "before_m": 0.905,
+   "feet_before_m": [
+    0.822,
+    0.948
+   ],
+   "angle_deg": 0,
+   "side_m": -0.05,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1759,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.29,
+   "last_m": 0.327
+  },
+  {
+   "applied": true,
+   "before_m": 1.719,
+   "feet_before_m": [
+    1.66,
+    1.801
+   ],
+   "angle_deg": 0,
+   "side_m": -0.055,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2929,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.265,
+   "last_m": 0.312
+  },
+  {
+   "applied": true,
+   "before_m": 1.328,
+   "feet_before_m": [
+    1.236,
+    1.377
+   ],
+   "angle_deg": 0,
+   "side_m": -0.101,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2348,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.354,
+   "last_m": 0.324
+  },
+  {
+   "applied": true,
+   "before_m": 0.978,
+   "feet_before_m": [
+    1.019,
+    0.949
+   ],
+   "angle_deg": 90,
+   "side_m": 1.317,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1875,
+   "status": "Fell",
+   "seconds": 5.572,
+   "position": 2.235,
+   "last_m": 0.851
+  },
+  {
+   "applied": true,
+   "before_m": 1.186,
+   "feet_before_m": [
+    1.235,
+    1.166
+   ],
+   "angle_deg": 90,
+   "side_m": 1.198,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2168,
+   "status": "Fell",
+   "seconds": 6.268,
+   "position": 2.219,
+   "last_m": 0.57
+  },
+  {
+   "applied": true,
+   "before_m": 1.001,
+   "feet_before_m": [
+    1.017,
+    0.947
+   ],
+   "angle_deg": 90,
+   "side_m": 1.19,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1909,
+   "status": "Fell",
+   "seconds": 6.074,
+   "position": 1.686,
+   "last_m": 0.229
+  },
+  {
+   "applied": true,
+   "before_m": 1.457,
+   "feet_before_m": [
+    1.449,
+    1.44
+   ],
+   "angle_deg": 90,
+   "side_m": 0.408,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2559,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.978,
+   "last_m": 0.317
+  },
+  {
+   "applied": true,
+   "before_m": 1.474,
+   "feet_before_m": [
+    1.449,
+    1.518
+   ],
+   "angle_deg": 90,
+   "side_m": 1.6,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2588,
+   "status": "Fell",
+   "seconds": 8.312,
+   "position": 2.644,
+   "last_m": 0.434
+  },
+  {
+   "applied": true,
+   "before_m": 1.74,
+   "feet_before_m": [
+    1.659,
+    1.808
+   ],
+   "angle_deg": 180,
+   "side_m": 0.133,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2954,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.151,
+   "last_m": 0.335
+  },
+  {
+   "applied": true,
+   "before_m": 1.124,
+   "feet_before_m": [
+    1.043,
+    1.166
+   ],
+   "angle_deg": 180,
+   "side_m": -0.035,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2070,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.949,
+   "last_m": 0.325
+  },
+  {
+   "applied": true,
+   "before_m": 0.889,
+   "feet_before_m": [
+    0.806,
+    0.949
+   ],
+   "angle_deg": 180,
+   "side_m": 0.39,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1734,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.032,
+   "last_m": 0.318
+  },
+  {
+   "applied": true,
+   "before_m": 0.763,
+   "feet_before_m": [
+    0.81,
+    0.744
+   ],
+   "angle_deg": 180,
+   "side_m": 0.375,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1556,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.022,
+   "last_m": 0.32
+  },
+  {
+   "applied": true,
+   "before_m": 1.508,
+   "feet_before_m": [
+    1.45,
+    1.587
+   ],
+   "angle_deg": 180,
+   "side_m": 0.133,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2631,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.153,
+   "last_m": 0.334
+  },
+  {
+   "applied": true,
+   "before_m": 1.133,
+   "feet_before_m": [
+    1.07,
+    1.166
+   ],
+   "angle_deg": 270,
+   "side_m": -0.242,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2084,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.357,
+   "last_m": 0.322
+  },
+  {
+   "applied": true,
+   "before_m": 1.625,
+   "feet_before_m": [
+    1.66,
+    1.584
+   ],
+   "angle_deg": 270,
+   "side_m": -0.252,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2803,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.423,
+   "last_m": 0.346
+  },
+  {
+   "applied": true,
+   "before_m": 1.69,
+   "feet_before_m": [
+    1.66,
+    1.724
+   ],
+   "angle_deg": 270,
+   "side_m": -0.774,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 2894,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.25,
+   "last_m": 0.197
+  },
+  {
+   "applied": true,
+   "before_m": 1.015,
+   "feet_before_m": [
+    1.017,
+    0.973
+   ],
+   "angle_deg": 270,
+   "side_m": -0.871,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1928,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.176,
+   "last_m": 0.246
+  },
+  {
+   "applied": true,
+   "before_m": 0.824,
+   "feet_before_m": [
+    0.81,
+    0.852
+   ],
+   "angle_deg": 270,
+   "side_m": 0.059,
+   "role": "Adjusted",
+   "force": 2,
+   "tick": 1650,
+   "status": "Fell",
+   "seconds": 6.136,
+   "position": 2.781,
+   "last_m": 0.853
+  },
+  {
+   "applied": true,
+   "before_m": 0.953,
+   "feet_before_m": [
+    1.002,
+    0.948
+   ],
+   "angle_deg": 0,
+   "side_m": -0.226,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 1843,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.396,
+   "last_m": 0.288
+  },
+  {
+   "applied": true,
+   "before_m": 1.533,
+   "feet_before_m": [
+    1.451,
+    1.588
+   ],
+   "angle_deg": 0,
+   "side_m": -0.063,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2667,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.428,
+   "last_m": 0.321
+  },
+  {
+   "applied": true,
+   "before_m": 1.085,
+   "feet_before_m": [
+    1.017,
+    1.165
+   ],
+   "angle_deg": 0,
+   "side_m": -0.278,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2017,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.463,
+   "last_m": 0.303
+  },
+  {
+   "applied": true,
+   "before_m": 1.576,
+   "feet_before_m": [
+    1.584,
+    1.588
+   ],
+   "angle_deg": 0,
+   "side_m": 0.834,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2738,
+   "status": "Fell",
+   "seconds": 10.294,
+   "position": 4.192,
+   "last_m": 0.673
+  },
+  {
+   "applied": true,
+   "before_m": 1.189,
+   "feet_before_m": [
+    1.236,
+    1.166
+   ],
+   "angle_deg": 0,
+   "side_m": -0.177,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2171,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.459,
+   "last_m": 0.305
+  },
+  {
+   "applied": true,
+   "before_m": 1.636,
+   "feet_before_m": [
+    1.66,
+    1.579
+   ],
+   "angle_deg": 90,
+   "side_m": 1.009,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2817,
+   "status": "Fell",
+   "seconds": 7.158,
+   "position": 2.574,
+   "last_m": 0.724
+  },
+  {
+   "applied": true,
+   "before_m": 1.259,
+   "feet_before_m": [
+    1.237,
+    1.289
+   ],
+   "angle_deg": 90,
+   "side_m": 1.206,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2267,
+   "status": "Fell",
+   "seconds": 6.554,
+   "position": 2.051,
+   "last_m": 0.347
+  },
+  {
+   "applied": true,
+   "before_m": 1.473,
+   "feet_before_m": [
+    1.449,
+    1.513
+   ],
+   "angle_deg": 90,
+   "side_m": 1.357,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2586,
+   "status": "Fell",
+   "seconds": 7.2,
+   "position": 2.203,
+   "last_m": 0.299
+  },
+  {
+   "applied": true,
+   "before_m": 1.053,
+   "feet_before_m": [
+    1.017,
+    1.112
+   ],
+   "angle_deg": 90,
+   "side_m": 1.093,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 1982,
+   "status": "Fell",
+   "seconds": 5.86,
+   "position": 1.855,
+   "last_m": 0.436
+  },
+  {
+   "applied": true,
+   "before_m": 0.91,
+   "feet_before_m": [
+    0.836,
+    0.948
+   ],
+   "angle_deg": 90,
+   "side_m": 1.104,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 1768,
+   "status": "Fell",
+   "seconds": 5.32,
+   "position": 1.355,
+   "last_m": 0.203
+  },
+  {
+   "applied": true,
+   "before_m": 1.802,
+   "feet_before_m": [
+    1.83,
+    1.808
+   ],
+   "angle_deg": 180,
+   "side_m": 0.072,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 3056,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.972,
+   "last_m": 0.314
+  },
+  {
+   "applied": true,
+   "before_m": 1.395,
+   "feet_before_m": [
+    1.448,
+    1.377
+   ],
+   "angle_deg": 180,
+   "side_m": 0.068,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2466,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.909,
+   "last_m": 0.326
+  },
+  {
+   "applied": true,
+   "before_m": 1.731,
+   "feet_before_m": [
+    1.66,
+    1.808
+   ],
+   "angle_deg": 180,
+   "side_m": 0.24,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2942,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.951,
+   "last_m": 0.33
+  },
+  {
+   "applied": true,
+   "before_m": 1.315,
+   "feet_before_m": [
+    1.237,
+    1.377
+   ],
+   "angle_deg": 180,
+   "side_m": 0.346,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2331,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.884,
+   "last_m": 0.327
+  },
+  {
+   "applied": true,
+   "before_m": 0.825,
+   "feet_before_m": [
+    0.81,
+    0.855
+   ],
+   "angle_deg": 180,
+   "side_m": 0.058,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 1651,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.802,
+   "last_m": 0.327
+  },
+  {
+   "applied": true,
+   "before_m": 0.952,
+   "feet_before_m": [
+    0.998,
+    0.948
+   ],
+   "angle_deg": 270,
+   "side_m": -1.536,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 1841,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.926,
+   "last_m": 0.199
+  },
+  {
+   "applied": true,
+   "before_m": 0.893,
+   "feet_before_m": [
+    0.807,
+    0.949
+   ],
+   "angle_deg": 270,
+   "side_m": -2.098,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 1741,
+   "status": "Fell",
+   "seconds": 7.854,
+   "position": 2.612,
+   "last_m": 0.217
+  },
+  {
+   "applied": true,
+   "before_m": 1.379,
+   "feet_before_m": [
+    1.405,
+    1.377
+   ],
+   "angle_deg": 270,
+   "side_m": -0.967,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2439,
+   "status": "Fell",
+   "seconds": 8.238,
+   "position": 2.282,
+   "last_m": 0.08
+  },
+  {
+   "applied": true,
+   "before_m": 1.342,
+   "feet_before_m": [
+    1.257,
+    1.377
+   ],
+   "angle_deg": 270,
+   "side_m": -0.331,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2369,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.301,
+   "last_m": 0.322
+  },
+  {
+   "applied": true,
+   "before_m": 1.482,
+   "feet_before_m": [
+    1.45,
+    1.545
+   ],
+   "angle_deg": 270,
+   "side_m": -1.068,
+   "role": "Adjusted",
+   "force": 3,
+   "tick": 2600,
+   "status": "Fell",
+   "seconds": 6.912,
+   "position": 2.622,
+   "last_m": 0.829
+  },
+  {
+   "applied": true,
+   "before_m": 1.551,
+   "feet_before_m": [
+    1.487,
+    1.588
+   ],
+   "angle_deg": 0,
+   "side_m": -0.048,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2695,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.568,
+   "last_m": 0.315
+  },
+  {
+   "applied": true,
+   "before_m": 0.93,
+   "feet_before_m": [
+    0.909,
+    0.948
+   ],
+   "angle_deg": 0,
+   "side_m": 0.233,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1803,
+   "status": "Fell",
+   "seconds": 6.028,
+   "position": 2.772,
+   "last_m": 0.755
+  },
+  {
+   "applied": true,
+   "before_m": 1.061,
+   "feet_before_m": [
+    1.017,
+    1.133
+   ],
+   "angle_deg": 0,
+   "side_m": -0.152,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1992,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.525,
+   "last_m": 0.316
+  },
+  {
+   "applied": true,
+   "before_m": 0.793,
+   "feet_before_m": [
+    0.81,
+    0.75
+   ],
+   "angle_deg": 0,
+   "side_m": -0.354,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1602,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.651,
+   "last_m": 0.312
+  },
+  {
+   "applied": true,
+   "before_m": 1.229,
+   "feet_before_m": [
+    1.237,
+    1.181
+   ],
+   "angle_deg": 0,
+   "side_m": -0.318,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2226,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.482,
+   "last_m": 0.297
+  },
+  {
+   "applied": true,
+   "before_m": 1.386,
+   "feet_before_m": [
+    1.432,
+    1.377
+   ],
+   "angle_deg": 90,
+   "side_m": 1.342,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2453,
+   "status": "Fell",
+   "seconds": 6.428,
+   "position": 1.888,
+   "last_m": 0.333
+  },
+  {
+   "applied": true,
+   "before_m": 0.81,
+   "feet_before_m": [
+    0.81,
+    0.799
+   ],
+   "angle_deg": 90,
+   "side_m": 0.892,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1629,
+   "status": "Fell",
+   "seconds": 4.678,
+   "position": 1.479,
+   "last_m": 0.514
+  },
+  {
+   "applied": true,
+   "before_m": 1.123,
+   "feet_before_m": [
+    1.04,
+    1.166
+   ],
+   "angle_deg": 90,
+   "side_m": 1.174,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2068,
+   "status": "Fell",
+   "seconds": 5.608,
+   "position": 1.782,
+   "last_m": 0.518
+  },
+  {
+   "applied": true,
+   "before_m": 1.263,
+   "feet_before_m": [
+    1.237,
+    1.303
+   ],
+   "angle_deg": 90,
+   "side_m": 1.185,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2272,
+   "status": "Fell",
+   "seconds": 6.102,
+   "position": 2.135,
+   "last_m": 0.679
+  },
+  {
+   "applied": true,
+   "before_m": 1.784,
+   "feet_before_m": [
+    1.754,
+    1.808
+   ],
+   "angle_deg": 90,
+   "side_m": 1.24,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 3024,
+   "status": "Fell",
+   "seconds": 7.442,
+   "position": 2.055,
+   "last_m": 0.137
+  },
+  {
+   "applied": true,
+   "before_m": 0.818,
+   "feet_before_m": [
+    0.81,
+    0.829
+   ],
+   "angle_deg": 180,
+   "side_m": 0.334,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1641,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.893,
+   "last_m": 0.333
+  },
+  {
+   "applied": true,
+   "before_m": 1.732,
+   "feet_before_m": [
+    1.66,
+    1.808
+   ],
+   "angle_deg": 180,
+   "side_m": 0.157,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2944,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.88,
+   "last_m": 0.319
+  },
+  {
+   "applied": true,
+   "before_m": 1.178,
+   "feet_before_m": [
+    1.23,
+    1.166
+   ],
+   "angle_deg": 180,
+   "side_m": 0.33,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2158,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.838,
+   "last_m": 0.333
+  },
+  {
+   "applied": true,
+   "before_m": 1.242,
+   "feet_before_m": [
+    1.237,
+    1.222
+   ],
+   "angle_deg": 180,
+   "side_m": 0.214,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2244,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.938,
+   "last_m": 0.319
+  },
+  {
+   "applied": true,
+   "before_m": 0.926,
+   "feet_before_m": [
+    0.891,
+    0.948
+   ],
+   "angle_deg": 180,
+   "side_m": -0.237,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1795,
+   "status": "Fell",
+   "seconds": 6.868,
+   "position": 2.361,
+   "last_m": 0.919
+  },
+  {
+   "applied": true,
+   "before_m": 1.646,
+   "feet_before_m": [
+    1.66,
+    1.583
+   ],
+   "angle_deg": 270,
+   "side_m": -1.048,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2832,
+   "status": "Fell",
+   "seconds": 7.134,
+   "position": 2.073,
+   "last_m": 0.268
+  },
+  {
+   "applied": true,
+   "before_m": 1.107,
+   "feet_before_m": [
+    1.017,
+    1.166
+   ],
+   "angle_deg": 270,
+   "side_m": -1.208,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2045,
+   "status": "Fell",
+   "seconds": 5.972,
+   "position": 1.869,
+   "last_m": 0.209
+  },
+  {
+   "applied": true,
+   "before_m": 1.462,
+   "feet_before_m": [
+    1.449,
+    1.462
+   ],
+   "angle_deg": 270,
+   "side_m": -0.964,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2567,
+   "status": "Fell",
+   "seconds": 6.53,
+   "position": 1.772,
+   "last_m": 0.177
+  },
+  {
+   "applied": true,
+   "before_m": 1.321,
+   "feet_before_m": [
+    1.236,
+    1.377
+   ],
+   "angle_deg": 270,
+   "side_m": -1.314,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2338,
+   "status": "Fell",
+   "seconds": 6.612,
+   "position": 2.678,
+   "last_m": 0.753
+  },
+  {
+   "applied": true,
+   "before_m": 1.66,
+   "feet_before_m": [
+    1.66,
+    1.611
+   ],
+   "angle_deg": 270,
+   "side_m": -0.986,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2851,
+   "status": "Fell",
+   "seconds": 7.144,
+   "position": 2.023,
+   "last_m": 0.211
+  },
+  {
+   "applied": true,
+   "before_m": 1.135,
+   "feet_before_m": [
+    1.078,
+    1.166
+   ],
+   "angle_deg": 0,
+   "side_m": -0.136,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2088,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.698,
+   "last_m": 0.318
+  },
+  {
+   "applied": true,
+   "before_m": 1.357,
+   "feet_before_m": [
+    1.309,
+    1.377
+   ],
+   "angle_deg": 0,
+   "side_m": -0.013,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2395,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.583,
+   "last_m": 0.323
+  },
+  {
+   "applied": true,
+   "before_m": 1.679,
+   "feet_before_m": [
+    1.66,
+    1.679
+   ],
+   "angle_deg": 0,
+   "side_m": 0.053,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2878,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.587,
+   "last_m": 0.322
+  },
+  {
+   "applied": true,
+   "before_m": 1.449,
+   "feet_before_m": [
+    1.449,
+    1.407
+   ],
+   "angle_deg": 0,
+   "side_m": -0.042,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2546,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.648,
+   "last_m": 0.326
+  },
+  {
+   "applied": true,
+   "before_m": 1.293,
+   "feet_before_m": [
+    1.237,
+    1.371
+   ],
+   "angle_deg": 0,
+   "side_m": 0.097,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2306,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 3.549,
+   "last_m": 0.32
+  },
+  {
+   "applied": true,
+   "before_m": 1.46,
+   "feet_before_m": [
+    1.449,
+    1.454
+   ],
+   "angle_deg": 90,
+   "side_m": 1.198,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2564,
+   "status": "Fell",
+   "seconds": 6.722,
+   "position": 2.286,
+   "last_m": 0.616
+  },
+  {
+   "applied": true,
+   "before_m": 1.53,
+   "feet_before_m": [
+    1.449,
+    1.588
+   ],
+   "angle_deg": 90,
+   "side_m": 1.181,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2663,
+   "status": "Fell",
+   "seconds": 6.764,
+   "position": 2.326,
+   "last_m": 0.632
+  },
+  {
+   "applied": true,
+   "before_m": 1.278,
+   "feet_before_m": [
+    1.237,
+    1.346
+   ],
+   "angle_deg": 90,
+   "side_m": 0.841,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2291,
+   "status": "Fell",
+   "seconds": 6.028,
+   "position": 1.808,
+   "last_m": 0.377
+  },
+  {
+   "applied": true,
+   "before_m": 1.456,
+   "feet_before_m": [
+    1.449,
+    1.435
+   ],
+   "angle_deg": 90,
+   "side_m": 1.234,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2557,
+   "status": "Fell",
+   "seconds": 6.718,
+   "position": 2.289,
+   "last_m": 0.606
+  },
+  {
+   "applied": true,
+   "before_m": 0.804,
+   "feet_before_m": [
+    0.81,
+    0.779
+   ],
+   "angle_deg": 90,
+   "side_m": 0.929,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1620,
+   "status": "Fell",
+   "seconds": 4.594,
+   "position": 1.542,
+   "last_m": 0.614
+  },
+  {
+   "applied": true,
+   "before_m": 1.12,
+   "feet_before_m": [
+    1.036,
+    1.166
+   ],
+   "angle_deg": 180,
+   "side_m": 0.157,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2065,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.783,
+   "last_m": 0.332
+  },
+  {
+   "applied": true,
+   "before_m": 0.911,
+   "feet_before_m": [
+    0.837,
+    0.948
+   ],
+   "angle_deg": 180,
+   "side_m": 0.153,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1769,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.741,
+   "last_m": 0.347
+  },
+  {
+   "applied": true,
+   "before_m": 1.244,
+   "feet_before_m": [
+    1.237,
+    1.227
+   ],
+   "angle_deg": 180,
+   "side_m": 0.196,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2246,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.935,
+   "last_m": 0.33
+  },
+  {
+   "applied": true,
+   "before_m": 1.464,
+   "feet_before_m": [
+    1.449,
+    1.473
+   ],
+   "angle_deg": 180,
+   "side_m": -0.107,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2571,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.829,
+   "last_m": 0.314
+  },
+  {
+   "applied": true,
+   "before_m": 1.09,
+   "feet_before_m": [
+    1.017,
+    1.166
+   ],
+   "angle_deg": 180,
+   "side_m": 0.123,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2022,
+   "status": "Walking",
+   "seconds": 10.4,
+   "position": 2.745,
+   "last_m": 0.33
+  },
+  {
+   "applied": true,
+   "before_m": 1.065,
+   "feet_before_m": [
+    1.017,
+    1.141
+   ],
+   "angle_deg": 270,
+   "side_m": -0.972,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1996,
+   "status": "Fell",
+   "seconds": 5.416,
+   "position": 1.655,
+   "last_m": 0.439
+  },
+  {
+   "applied": true,
+   "before_m": 0.806,
+   "feet_before_m": [
+    0.81,
+    0.785
+   ],
+   "angle_deg": 270,
+   "side_m": -1.005,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1623,
+   "status": "Fell",
+   "seconds": 4.674,
+   "position": 1.227,
+   "last_m": 0.273
+  },
+  {
+   "applied": true,
+   "before_m": 0.761,
+   "feet_before_m": [
+    0.81,
+    0.744
+   ],
+   "angle_deg": 270,
+   "side_m": -0.884,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 1553,
+   "status": "Fell",
+   "seconds": 4.696,
+   "position": 1.418,
+   "last_m": 0.399
+  },
+  {
+   "applied": true,
+   "before_m": 1.468,
+   "feet_before_m": [
+    1.449,
+    1.489
+   ],
+   "angle_deg": 270,
+   "side_m": -0.949,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2577,
+   "status": "Fell",
+   "seconds": 6.534,
+   "position": 1.762,
+   "last_m": 0.164
+  },
+  {
+   "applied": true,
+   "before_m": 1.387,
+   "feet_before_m": [
+    1.434,
+    1.377
+   ],
+   "angle_deg": 270,
+   "side_m": -0.872,
+   "role": "Adjusted",
+   "force": 4,
+   "tick": 2454,
+   "status": "Fell",
+   "seconds": 6.72,
+   "position": 2.12,
+   "last_m": 0.337
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+approach,seed,attempts,passes,cpu_seconds
+independent,41,4200,0,166.53959
+independent,42,1806,1,123.04379
+independent,43,966,1,57.79153
+H1,41,6,3,5.57189
+H1,42,6,4,5.58233
+H1,43,18,1,11.52329

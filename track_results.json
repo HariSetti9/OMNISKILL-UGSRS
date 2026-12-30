@@ -1,0 +1,300 @@
+{
+  "weights": "70695cec51e20d2d46352df51d3161f78b32d3652601af7b7bcd2434e1fd4626",
+  "adapter": [
+    0.85,
+    1.25,
+    1.0,
+    30,
+    0.0
+  ],
+  "trials": [
+    {
+      "role": "Original",
+      "force": 0,
+      "tick": null,
+      "status": "Fell",
+      "seconds": 2.684,
+      "position": 0.944,
+      "last_m": 0.399
+    },
+    {
+      "role": "Original",
+      "force": 1,
+      "tick": 750,
+      "status": "Fell",
+      "seconds": 2.676,
+      "position": 1.205,
+      "last_m": 0.638
+    },
+    {
+      "role": "Original",
+      "force": 1,
+      "tick": 850,
+      "status": "Fell",
+      "seconds": 2.68,
+      "position": 1.142,
+      "last_m": 0.597
+    },
+    {
+      "role": "Original",
+      "force": 1,
+      "tick": 950,
+      "status": "Fell",
+      "seconds": 2.684,
+      "position": 1.091,
+      "last_m": 0.546
+    },
+    {
+      "role": "Original",
+      "force": 1,
+      "tick": 1050,
+      "status": "Fell",
+      "seconds": 2.684,
+      "position": 0.944,
+      "last_m": 0.399
+    },
+    {
+      "role": "Original",
+      "force": 1,
+      "tick": 897,
+      "status": "Fell",
+      "seconds": 2.682,
+      "position": 1.136,
+      "last_m": 0.591
+    },
+    {
+      "role": "Original",
+      "force": 2,
+      "tick": 750,
+      "status": "Fell",
+      "seconds": 2.662,
+      "position": 1.195,
+      "last_m": 0.628
+    },
+    {
+      "role": "Original",
+      "force": 2,
+      "tick": 850,
+      "status": "Fell",
+      "seconds": 2.676,
+      "position": 1.106,
+      "last_m": 0.561
+    },
+    {
+      "role": "Original",
+      "force": 2,
+      "tick": 950,
+      "status": "Fell",
+      "seconds": 2.682,
+      "position": 1.144,
+      "last_m": 0.599
+    },
+    {
+      "role": "Original",
+      "force": 2,
+      "tick": 1050,
+      "status": "Fell",
+      "seconds": 2.684,
+      "position": 0.944,
+      "last_m": 0.399
+    },
+    {
+      "role": "Original",
+      "force": 2,
+      "tick": 897,
+      "status": "Fell",
+      "seconds": 2.68,
+      "position": 1.161,
+      "last_m": 0.616
+    },
+    {
+      "role": "Original",
+      "force": 4,
+      "tick": 750,
+      "status": "Fell",
+      "seconds": 2.636,
+      "position": 1.428,
+      "last_m": 0.827
+    },
+    {
+      "role": "Original",
+      "force": 4,
+      "tick": 850,
+      "status": "Fell",
+      "seconds": 2.664,
+      "position": 1.25,
+      "last_m": 0.717
+    },
+    {
+      "role": "Original",
+      "force": 4,
+      "tick": 950,
+      "status": "Fell",
+      "seconds": 2.682,
+      "position": 1.167,
+      "last_m": 0.622
+    },
+    {
+      "role": "Original",
+      "force": 4,
+      "tick": 1050,
+      "status": "Fell",
+      "seconds": 2.684,
+      "position": 0.944,
+      "last_m": 0.399
+    },
+    {
+      "role": "Original",
+      "force": 4,
+      "tick": 897,
+      "status": "Fell",
+      "seconds": 2.676,
+      "position": 1.171,
+      "last_m": 0.625
+    },
+    {
+      "role": "Adjusted",
+      "force": 0,
+      "tick": null,
+      "status": "Walking",
+      "seconds": 10.4,
+      "position": 3.651,
+      "last_m": 0.399
+    },
+    {
+      "role": "Adjusted",
+      "force": 1,
+      "tick": 750,
+      "status": "Fell",
+      "seconds": 3.744,
+      "position": 2.02,
+      "last_m": 0.573
+    },
+    {
+      "role": "Adjusted",
+      "force": 1,
+      "tick": 850,
+      "status": "Fell",
+      "seconds": 4.308,
+      "position": 2.102,
+      "last_m": 0.526
+    },
+    {
+      "role": "Adjusted",
+      "force": 1,
+      "tick": 950,
+      "status": "Fell",
+      "seconds": 5.04,
+      "position": 2.217,
+      "last_m": 0.543
+    },
+    {
+      "role": "Adjusted",
+      "force": 1,
+      "tick": 1050,
+      "status": "Fell",
+      "seconds": 5.568,
+      "position": 2.575,
+      "last_m": 0.622
+    },
+    {
+      "role": "Adjusted",
+      "force": 1,
+      "tick": 897,
+      "status": "Fell",
+      "seconds": 4.8,
+      "position": 2.237,
+      "last_m": 0.547
+    },
+    {
+      "role": "Adjusted",
+      "force": 2,
+      "tick": 750,
+      "status": "Fell",
+      "seconds": 2.878,
+      "position": 1.437,
+      "last_m": 0.681
+    },
+    {
+      "role": "Adjusted",
+      "force": 2,
+      "tick": 850,
+      "status": "Fell",
+      "seconds": 4.92,
+      "position": 2.861,
+      "last_m": 0.693
+    },
+    {
+      "role": "Adjusted",
+      "force": 2,
+      "tick": 950,
+      "status": "Fell",
+      "seconds": 4.902,
+      "position": 2.606,
+      "last_m": 0.753
+    },
+    {
+      "role": "Adjusted",
+      "force": 2,
+      "tick": 1050,
+      "status": "Fell",
+      "seconds": 8.68,
+      "position": 3.645,
+      "last_m": 0.596
+    },
+    {
+      "role": "Adjusted",
+      "force": 2,
+      "tick": 897,
+      "status": "Walking",
+      "seconds": 10.4,
+      "position": 4.067,
+      "last_m": 0.304
+    },
+    {
+      "role": "Adjusted",
+      "force": 4,
+      "tick": 750,
+      "status": "Fell",
+      "seconds": 2.624,
+      "position": 1.49,
+      "last_m": 0.977
+    },
+    {
+      "role": "Adjusted",
+      "force": 4,
+      "tick": 850,
+      "status": "Fell",
+      "seconds": 2.988,
+      "position": 1.717,
+      "last_m": 0.859
+    },
+    {
+      "role": "Adjusted",
+      "force": 4,
+      "tick": 950,
+      "status": "Fell",
+      "seconds": 3.67,
+      "position": 2.409,
+      "last_m": 0.854
+    },
+    {
+      "role": "Adjusted",
+      "force": 4,
+      "tick": 1050,
+      "status": "Fell",
+      "seconds": 4.926,
+      "position": 2.689,
+      "last_m": 0.62
+    },
+    {
+      "role": "Adjusted",
+      "force": 4,
+      "tick": 897,
+      "status": "Fell",
+      "seconds": 3.178,
+      "position": 1.991,
+      "last_m": 0.975
+    }
+  ]
+}
