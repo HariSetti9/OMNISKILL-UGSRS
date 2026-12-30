@@ -12,12 +12,12 @@ echo Installing required packages for first use ...
 ".venv\Scripts\python.exe" -m pip install --only-binary=:all: -r requirements.txt
 if errorlevel 1 goto fail
 :run
-".venv\Scripts\python.exe" -c "from setup_lab import *; files=json.loads((base/'models_lab.json').read_text()); list(ThreadPoolExecutor(4).map(get,[(k,v) for k,v in files.items() if k.startswith('booster_t1/')]))"
+".venv\Scripts\python.exe" setup_lab.py
 if errorlevel 1 goto fail
 ".venv\Scripts\python.exe" walk_first_live.py
 goto end
 :needpy
-echo Install Python 3.12 x64 including the py launcher. Reopen Command Prompt and run WALKFIRST.cmd.
+echo Install Python 3.12 x64 including the py launcher. Reopen Command Prompt and run RUN.cmd.
 echo You can use winget install -e --id Python.Python.3.12
 goto fail
 :end

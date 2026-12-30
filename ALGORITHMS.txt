@@ -1,0 +1,133 @@
+OMNISKILL | How the robot walks and how we test it
+===================================================
+
+Unitree H1 is the teacher. Booster T1 is the robot receiving the skill.
+We use a computer simulation called MuJoCo. It calculates how the robots
+move when motors turn, feet touch the ground or a force pushes the body.
+
+1. How does H1 decide where to move its legs?
+----------------------------------------------
+Method: Long Short-Term Memory (LSTM)
+File: legs.py
+
+Walking depends on what just happened. For example, a robot lifting its
+left foot needs to know how its weight shifted during the last step.
+
+H1's trained program uses recent movements, body tilt, joint positions,
+joint speeds and a walking command. It calculates ten target angles:
+three for each hip, one for each knee and one for each ankle.
+
+Unitree supplied the trained program. We use it to calculate movements.
+
+2. What does T1 receive?
+-------------------------
+Method: Copy the trained model and match the joints
+Files: walk_first_live.py, data/h1/weights.npz, transfer_physics.py
+
+We copy 29,802 numbers that tell the program how to turn sensor readings
+into joint movements. We compare the two files byte by byte. The copied
+numbers stay fixed. T1 uses its own sensor readings as it walks.
+
+We match each output to the corresponding joint on T1. For example,
+the left knee command goes to T1's left knee. A separate rule controls
+sideways ankle movement. T1 needs its own motor settings because its
+body differs from H1's.
+
+3. How does a joint reach its target?
+--------------------------------------
+Method: Proportional-derivative (PD) control
+Files: legs.py, transfer_physics.py
+
+Imagine the knee is bent 20 degrees and the target is 30 degrees.
+The controller uses the 10-degree gap to decide how hard to turn the
+motor. It also checks how fast the knee is moving. This helps slow the
+movement as the knee approaches the target.
+
+During the balance test, the updated controller also checks how far
+and how fast the body leans. It adjusts the hips and ankles to help
+the robot stay upright.
+
+4. How does practice improve the settings?
+-------------------------------------------
+Method: Cross-Entropy Method (CEM)
+Files: experiments/independent.py, experiments/c.cpp, experiments/adapt.py
+
+The simulator tries several combinations of settings. It scores each
+attempt using the robot's movement and balance. It keeps the strongest
+attempts and uses them to choose the next group of settings to try.
+
+Without H1's file:
+  T1 starts with a programmed pattern that alternates its legs.
+  It varies 15 settings, including step timing and knee movement.
+  It tries 42 combinations per round and learns from the best six.
+
+With H1's file:
+  T1 keeps the walking program unchanged. It adjusts five settings:
+  motor strength, timing, starting pose, sideways ankle correction
+  and joint offsets. It tries six combinations and uses the best two.
+
+This explains what "without retraining" means here. T1 reuses the
+trained program, but finding suitable motor settings still takes trials.
+
+5. How do we know T1 actually walked?
+--------------------------------------
+Files: track_study.py, experiments/c.cpp, results/walking.csv
+
+T1 has 10.4 seconds to cover at least two metres. It must stay upright
+and move forward more than 10 cm in the final second. Standing still
+fails this test. A practice run passes when at least one attempt passes.
+We count every attempt in the final round.
+
+With H1's file, T1 passed all three runs. Without it, T1 passed two.
+Reuse used less processor time in these tests. The two programs differ,
+and this comparison excludes the time originally spent training H1.
+
+6. How do we estimate the chance of failure?
+---------------------------------------------
+Method: Count past failures with Laplace smoothing
+Files: experiments/risk.py, results/matched.csv
+
+We tested two sets of motor settings on the same 100 pushes. Both
+used the copied H1 program. Before a new test, we looked up past pushes
+with the same strength and direction. We knew those two details in advance.
+
+Estimated risk = (past failures + 1) / (matching tests + 2)
+
+This adds one assumed failure and one assumed success. It avoids calling
+a setting completely safe or certain to fail after just a few examples.
+
+Example from test 8:
+  Earlier settings: 5 failures in 5 tests. Estimate = 6/7, about 86%.
+  Updated settings: 1 failure in 5 tests. Estimate = 2/7, about 29%.
+
+We chose the lower estimate before the test. If estimates were equal,
+we chose the earlier settings. We then tested both settings. In test 8,
+T1 fell with the earlier settings and kept walking with the updated ones.
+
+7. Did the prediction help?
+-----------------------------
+Method: Repeat the same push under both settings
+Files: experiments/score.py, verify.py
+
+We used 48 new push timings. Each pair had the same start, push time,
+strength and direction. We only pushed after T1 had started walking.
+
+  Always use earlier settings        24 passes out of 48
+  Always use updated settings        32 passes out of 48
+  Choose by estimated risk           33 passes out of 48
+
+The motor changes added eight passes. Choosing by risk added one more.
+We need more tests to know whether that small advantage will repeat.
+
+Two ways to check predictions:
+  A risk above 50% counts as a predicted failure. The forecast got
+  44 of 48 selected outcomes right, including correctly predicted falls.
+  The robot itself passed 33 times.
+
+  The Brier score measures how far a probability was from the outcome.
+  Write a failure as 1 and a pass as 0. Subtract that value from the
+  predicted probability, square the difference, then average across
+  tests. Smaller is better. The selected settings scored 0.069.
+
+The prediction chooses between two ways to use H1's skill. It does not
+decide whether learning independently would be safer or cheaper.
